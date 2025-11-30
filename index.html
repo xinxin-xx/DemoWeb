@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>王老吉龟苓膏 · 溯源查询</title>
+  <style>
+    :root{
+      --green:#0f7a3a;
+      --light:#f6f7f9;
+      --text:#222;
+      --muted:#666;
+      --card:#fff;
+      --line:#e8e8e8;
+    }
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+                   Arial, "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--light);
+      color: var(--text);
+    }
+    header{
+      background: linear-gradient(120deg, #0f7a3a, #16a34a);
+      color:#fff;
+      padding:18px 16px;
+    }
+    header h1{
+      margin:0 0 6px 0;
+      font-size:20px;
+      letter-spacing: .5px;
+    }
+    header .sub{
+      font-size:13px;
+      opacity:.95;
+    }
+    .container{
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 12px;
+    }
+    .notice{
+      background:#fff8e1;
+      border:1px dashed #f1c40f;
+      color:#8a6d00;
+      padding:10px 12px;
+      border-radius:10px;
+      font-size:13px;
+      margin:12px 0;
+    }
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap:12px;
+    }
+    .card{
+      background:var(--card);
+      border-radius:14px;
+      padding:14px;
+      box-shadow: 0 6px 18px rgba(0,0,0,.05);
+      border:1px solid var(--line);
+      grid-column: span 12;
+    }
+    .card h2{
+      margin:0 0 10px 0;
+      font-size:16px;
+      display:flex;
+      align-items:center;
+      gap:8px;
+    }
+    .tag{
+      font-size:12px;
+      background:#e9f7ef;
+      color:var(--green);
+      padding:2px 6px;
+      border-radius:999px;
+      border:1px solid #cfead8;
+    }
+    .row{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px 14px;
+      font-size:14px;
+      line-height:1.6;
+    }
+    .item{
+      min-width: 240px;
+    }
+    .label{
+      color:var(--muted);
+      font-size:12px;
+      margin-bottom:2px;
+    }
+    .value{
+      font-weight:600;
+    }
+
+    .timeline{
+      list-style:none;
+      padding:0;
+      margin:0;
+      position:relative;
+    }
+    .timeline li{
+      position:relative;
+      padding:10px 10px 10px 26px;
+      border-left:2px solid #dfe8e2;
+      margin-left:8px;
+    }
+    .timeline li::before{
+      content:"";
+      position:absolute;
+      left:-7px;
+      top:16px;
+      width:12px;
+      height:12px;
+      background:#fff;
+      border:2px solid var(--green);
+      border-radius:50%;
+    }
+    .t-title{
+      font-weight:700;
+      margin-bottom:4px;
+    }
+    .t-meta{
+      font-size:12px;
+      color:var(--muted);
+      margin-bottom:6px;
+    }
+    .t-desc{
+      font-size:14px;
+    }
+
+    table{
+      width:100%;
+      border-collapse:collapse;
+      font-size:14px;
+    }
+    th,td{
+      text-align:left;
+      padding:8px;
+      border-bottom:1px solid var(--line);
+      vertical-align:top;
+    }
+    th{
+      color:var(--muted);
+      font-weight:600;
+      width:140px;
+      background:#fafafa;
+    }
+
+    .verify{
+      display:flex;
+      align-items:center;
+      gap:8px;
+      font-size:14px;
+    }
+    .dot{
+      width:10px;
+      height:10px;
+      border-radius:50%;
+      background:#22c55e;
+      box-shadow:0 0 0 3px #dbfce7;
+    }
+
+    .footer{
+      font-size:12px;
+      color:var(--muted);
+      text-align:center;
+      padding:18px 0 30px;
+    }
+
+    @media (min-width:720px){
+      .card.half{ grid-column: span 6; }
+      .card.third{ grid-column: span 4; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>王老吉龟苓膏 · 溯源查询</h1>
+    <div class="sub">Traceability Page (Demo) · 扫码结果展示页</div>
+  </header>
+
+  <div class="container">
+    <div class="notice">
+      提示：本页面为示例溯源码展示。实际溯源信息以生产企业官方系统为准。
+    </div>
+
+    <div class="grid">
+      <!-- 基本信息 -->
+      <section class="card">
+        <h2>产品基本信息 <span class="tag">批次溯源</span></h2>
+        <div class="row">
+          <div class="item">
+            <div class="label">产品名称</div>
+            <div class="value">王老吉龟苓膏（经典原味）</div>
+          </div>
+          <div class="item">
+            <div class="label">规格</div>
+            <div class="value">250g / 盒</div>
+          </div>
+          <div class="item">
+            <div class="label">产品类型</div>
+            <div class="value">植物饮食类甜品</div>
+          </div>
+          <div class="item">
+            <div class="label">执行标准</div>
+            <div class="value">GB/T 20977（示例）</div>
+          </div>
+          <div class="item">
+            <div class="label">溯源码</div>
+            <div class="value">WLJ-GLG-20251130-0007</div>
+          </div>
+          <div class="item">
+            <div class="label">生产批号</div>
+            <div class="value">2025-11-30-A07</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 生产企业 -->
+      <section class="card half">
+        <h2>生产企业信息</h2>
+        <table>
+          <tr>
+            <th>企业名称</th>
+            <td>王老吉健康产业有限公司（示例）</td>
+          </tr>
+          <tr>
+            <th>生产地址</th>
+            <td>广西梧州市万秀区健康产业园 6 号（示例）</td>
+          </tr>
+          <tr>
+            <th>生产许可证</th>
+            <td>SC10345XXXXXX（示例）</td>
+          </tr>
+          <tr>
+            <th>客服热线</th>
+            <td>400-888-8888（示例）</td>
+          </tr>
+        </table>
+      </section>
+
+      <!-- 质检信息 -->
+      <section class="card half">
+        <h2>质量检验信息</h2>
+        <div class="verify">
+          <span class="dot"></span>
+          <span>该批次出厂检验合格（示例）</span>
+        </div>
+        <table style="margin-top:8px">
+          <tr>
+            <th>检验机构</th>
+            <td>企业自检实验室 / 第三方联合检验（示例）</td>
+          </tr>
+          <tr>
+            <th>检验项目</th>
+            <td>微生物、重金属、理化指标、感官指标</td>
+          </tr>
+          <tr>
+            <th>检验日期</th>
+            <td>2025-12-01</td>
+          </tr>
+          <tr>
+            <th>报告编号</th>
+            <td>QC-GLG-20251201-1196（示例）</td>
+          </tr>
+        </table>
+      </section>
+
+      <!-- 原料溯源 -->
+      <section class="card">
+        <h2>原料溯源信息</h2>
+        <table>
+          <tr>
+            <th>龟苓膏草本配方</th>
+            <td>
+              仙草、土茯苓、鸡骨草、金银花等（示例配方）<br/>
+              供应商：广西草本药食同源基地（示例）<br/>
+              入库批次：HB-20251120-03
+            </td>
+          </tr>
+          <tr>
+            <th>辅料</th>
+            <td>
+              冰糖、淀粉、饮用水（示例）<br/>
+              供应商：华南辅料供应链集团（示例）<br/>
+              入库批次：FL-20251118-09
+            </td>
+          </tr>
+          <tr>
+            <th>包装材料</th>
+            <td>
+              PP 食品级内盒 / 纸盒彩印外包（示例）<br/>
+              供应商：广州市安心包装有限公司（示例）<br/>
+              来料检验：合格
+            </td>
+          </tr>
+        </table>
+      </section>
+
+      <!-- 生产流转 -->
+      <section class="card">
+        <h2>生产与流转记录</h2>
+        <ul class="timeline">
+          <li>
+            <div class="t-title">原料验收入库</div>
+            <div class="t-meta">2025-11-20 09:35 · 原料仓</div>
+            <div class="t-desc">
+              草本原料到厂，完成抽检、留样、入库登记；入库温湿度记录正常。
+            </div>
+          </li>
+          <li>
+            <div class="t-title">配料与熬制</div>
+            <div class="t-meta">2025-11-30 10:10 · 熬制车间</div>
+            <div class="t-desc">
+              按标准工艺进行草本提取与熬制，关键控制点（温度、时间、浓度）在线监测合格。
+            </div>
+          </li>
+          <li>
+            <div class="t-title">灌装封口</div>
+            <div class="t-meta">2025-11-30 14:22 · 灌装线 2 号</div>
+            <div class="t-desc">
+              自动灌装完成后进行封口完整性抽检；抽检样本合格。
+            </div>
+          </li>
+          <li>
+            <div class="t-title">成品检验与入库</div>
+            <div class="t-meta">2025-12-01 11:05 · 成品库</div>
+            <div class="t-desc">
+              完成出厂检验并判定合格，成品入库待发。
+            </div>
+          </li>
+          <li>
+            <div class="t-title">物流出库</div>
+            <div class="t-meta">2025-12-02 08:40 · 华南配送中心</div>
+            <div class="t-desc">
+              冷链/常温配送（示例），出库扫码绑定溯源批次。
+            </div>
+          </li>
+          <li>
+            <div class="t-title">终端上架</div>
+            <div class="t-meta">2025-12-03 16:15 · 株洲市某商超（示例）</div>
+            <div class="t-desc">
+              门店验货上架，储存要求：阴凉干燥处，避免阳光直射。
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- 防伪与提示 -->
+      <section class="card third">
+        <h2>防伪验证</h2>
+        <p style="font-size:14px;line-height:1.7;margin:0;">
+          本溯源码为一次性查询码（示例）。若提示重复查询次数异常，请联系官方客服核验。
+        </p>
+      </section>
+
+      <section class="card third">
+        <h2>食用与储存建议</h2>
+        <p style="font-size:14px;line-height:1.7;margin:0;">
+          开封即食，冷藏口感更佳。建议在保质期内食用完毕。
+        </p>
+      </section>
+
+      <section class="card third">
+        <h2>保质期信息</h2>
+        <div class="row">
+          <div class="item" style="min-width:auto;">
+            <div class="label">生产日期</div>
+            <div class="value">2025-11-30</div>
+          </div>
+          <div class="item" style="min-width:auto;">
+            <div class="label">保质期</div>
+            <div class="value">180 天（示例）</div>
+          </div>
+          <div class="item" style="min-width:auto;">
+            <div class="label">到期日期</div>
+            <div class="value">2026-05-29</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 底部 -->
+      <div class="footer card">
+        数据更新时间：2025-12-03 17:20（示例）<br/>
+        © 王老吉龟苓膏溯源系统 Demo · 仅供教学/演示
+      </div>
+    </div>
+  </div>
+</body>
+</html>
